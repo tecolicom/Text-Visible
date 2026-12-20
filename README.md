@@ -1,4 +1,4 @@
-
+[![Actions Status](https://github.com/tecolicom/Text-Visible/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/tecolicom/Text-Visible/actions?workflow=test) [![MetaCPAN Release](https://badge.fury.io/pl/Text-Visible.svg)](https://metacpan.org/release/Text-Visible)
 # NAME
 
 Text::Visible - visible symbols for invisible characters
